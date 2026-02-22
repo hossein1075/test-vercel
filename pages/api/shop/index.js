@@ -1,4 +1,5 @@
 import supabase from "@/lib/supabase"
+import { log } from "console"
 import crypto from "crypto"
 
 export default async function handler(req, res) {
@@ -9,6 +10,10 @@ export default async function handler(req, res) {
     const { data, error } = await supabase
       .from("clothe")
       .select("*")
+
+     
+       console.log('data =>', data);
+      console.log('err =>', error);
 
     if (error) {
       return res.status(500).json({ error: error.message })
