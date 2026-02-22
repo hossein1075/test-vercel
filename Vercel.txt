@@ -1,0 +1,11 @@
+ vercel
+
+step 1
+ Vercel Dashboard
+ → Project
+ → Settings
+ → Environment Variables 
+ 
+step 2
+ SUPABASE_URL
+ SUPABASE_SERVICE_ROLE_KEY
